@@ -1,0 +1,48 @@
+xdg-open <nombre de archivo> :
+sirve para abrir cualquier archivo con el programa que usaria linux por defecto para abrirlo
+
+
+nano nombre_archivo.txt : para crear un archivo y el mismo para abrirlo y modificarlo
+
+comando para borrar archivos
+Comando Básico
+Escribe rm seguido del nombre del archivo:
+
+rm nombre_archivo.txt
+
+Nota: Esta acción es permanente; el archivo no va a la papelera de reciclaje. 
+
+Opciones Recomendadas
+Para mayor seguridad o necesidades específicas:
+
+Confirmación (-i): Pide confirmación antes de borrar cada archivo. Ideal para evitar errores.
+rm -i nombre_archivo.txt
+
+Forzar (-f): Elimina archivos protegidos contra escritura sin preguntar.
+rm -f nombre_archivo.txt
+
+Detallado (-v): Muestra en pantalla cada archivo que está siendo eliminado.
+rm -v nombre_archivo.txt
+
+Eliminar Varios Archivos
+Puedes borrar múltiples archivos listándolos o usando comodines:
+
+rm archivo1.txt archivo2.txt
+rm *.txt  # Elimina todos los archivos .txt en la carpeta actual
+
+Eliminación Segura (Opcional)
+Si necesitas que el archivo sea irrecuperable (sobrescribiendo sus datos), usa el comando shred, que ya viene instalado en Linux Mint:
+
+shred -u nombre_archivo.txt
+
+comandos de git
+
+como agregar colaboradores en un repo:
+gh api --method PUT repost/:owner/:repo/collaborators/<usuario> -f permission=<opcion>
+opciones:
+pull :solo lectura
+push :lectura y escritura
+admin : control total del protecto 
+
+para ver quienes son los colaboradores del proyecto
+gh api repos/:owner/:repo/collaborators --jq '.[].login'
